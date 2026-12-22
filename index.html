@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hungary PhD Supervisor Finder | SkolarshipRadar</title>
+<meta name="description" content="Find potential PhD supervisors at Stipendium Hungaricum universities that match your research interest.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12372a">
+<link rel="icon" href="icons/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="brand"><img src="icons/logo.png" alt="" width="36" height="36">SkolarshipRadar</p>
+    <h1>Hungary PhD Supervisor Finder</h1>
+    <p class="lede">Describe your research interest and get up to five researchers at Stipendium Hungaricum universities who publish on it.</p>
+  </div>
+</header>
+<main class="wrap">
+  <form id="form">
+    <label for="field">Your field</label>
+    <select id="field" required><option value="">Choose your field</option></select>
+    <label for="q">Your research interest</label>
+    <textarea id="q" rows="3" maxlength="600" required placeholder="Example: machine learning for detecting network intrusions in IoT devices" aria-describedby="qh"></textarea>
+    <p id="qh" class="hint">Use the technical words you would put in a thesis title. Five to fifteen words work best.</p>
+    <label for="uni">University <span class="opt">optional</span></label>
+    <select id="uni"><option value="">Any university</option></select>
+    <label class="check"><input type="checkbox" id="mail"> Only show people with a published email</label>
+    <button id="go" type="submit">Find supervisors</button>
+    <p id="msg" role="status" aria-live="polite"></p>
+  </form>
+  <section id="out" aria-label="Results"></section>
+  <section class="about">
+    <h2>Before you write to anyone</h2>
+    <ul>
+      <li>These are suggestions based on published papers. They are not offers, and nobody here has agreed to supervise you.</li>
+      <li>Confirm on <a href="https://www.doktori.hu" target="_blank" rel="noopener">doktori.hu</a> that the person supervises in the doctoral school you will choose.</li>
+      <li>Read the doctoral school's page. Some schools want you to contact a coordinator first.</li>
+      <li>Read at least one of their papers, then write your own message. Do not send the same email to many people.</li>
+      <li>The Stipendium Hungaricum application closes on 15 January 2027 at 2:00 PM, Nigeria time. If your school needs a supervisor's statement, it is due by 15 March 2027, with a signed declaration uploaded by 15 January.</li>
+    </ul>
+    <details><summary>Where this information comes from</summary>
+      <p>Researchers and papers come from OpenAlex. Doctoral schools and coordinator emails come from the official Stipendium Hungaricum website. Emails come from published papers or public ORCID profiles, and each one links to its source. Names are matched automatically, so mistakes are possible.</p>
+      <p>What you type stays on your device. This is an independent guide, not an official Stipendium Hungaricum service.</p>
+      <p>Are you listed here and want a correction or removal? Write to <a href="mailto:ogunji.st@gmail.com?subject=Supervisor%20Finder%20correction">ogunji.st@gmail.com</a>.</p>
+      <p id="built"></p>
+    </details>
+  </section>
+</main>
+<footer class="wrap"><a href="https://whatsapp.com/channel/0029VbDYQnI6BIEkiEFVW30o" target="_blank" rel="noopener">Follow the SkolarshipRadar WhatsApp channel</a></footer>
+<script src="search.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
